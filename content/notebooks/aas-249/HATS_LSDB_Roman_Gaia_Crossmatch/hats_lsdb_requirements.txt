@@ -1,0 +1,5 @@
+astropy>=7.2.0
+matplotlib
+git+https://github.com/snbianco/astroquery.git@mast-beta-release
+lsdb>=0.11.2
+mocpy
